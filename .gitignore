@@ -1,0 +1,52 @@
+/assets/*
+!/assets/rom/
+/assets/rom/*
+!/assets/rom/sms/
+/assets/rom/sms/*
+!/assets/rom/sms/README.txt
+/build/
+/dist/
+/out/
+/releases/
+/logs/
+/captures/
+/local/
+/.cache/
+/.venv/
+/.toolchain/
+/.vscode/
+__pycache__/
+*.pyc
+*.sms
+*.rom
+*.sid
+*.mod
+*.wav
+*.pcm
+*.raw
+*.adf
+*.hdf
+*.ipf
+*.dms
+*.lha
+*.slave
+*.m3t
+*.uss
+*.o
+*.lst
+*.map
+# Zrzuty ekranu i obrazy (moga zawierac grafike gry) - wyjatki dopisywac jawnie
+*.png
+*.bmp
+*.iff
+*.zx0
+# Pliki generowane przez narzedzia (mapa pol, dane rdzenia)
+/include/gen/
+/a.out
+
+# Zrzuty ekranu do README (decyzja uzytkownika, issue #44)
+!docs/screenshots/*.png
+
+# Zrzut wlasnego przykladu z artykulu (bez grafiki gry)
+!docs/tutorial-cracktro/zrzut.png
+/docs/tutorial-cracktro/build/

@@ -1,0 +1,44 @@
+Scope of this license
+---------------------
+The MIT License below applies ONLY to the tools written for this project: the Python scripts in tools/
+(tools/**/*.py) and tools/build.cmd.
+
+It does NOT apply to:
+- src/ and include/ - the 68000 port of the game, translated from the original Sega Master System game code;
+- any data extracted from the original game - Sonic The Hedgehog, its characters, graphics, music and sound
+  effects are the property of SEGA;
+- the converted music and sound effects in music/ (music by Masato Nakamura and Yuzo Koshiro, C64 arrangement by
+  Encore) and the hacktro logo in tools/data/ (a rendition of a SEGA trademark);
+- third-party code and files, such as src/lib/zx0.s (zlib licence, see the notice in the file) - see
+  CREDITS.md for their authors and terms.
+
+Use in any way for profit is prohibited for the game and its data: src/, include/, music/, tools/data/, any data
+extracted from the original game and the built disk images and archives (ADF, LHA). This restriction does not apply to the MIT-licensed tools;
+third-party files keep their own terms.
+
+SonicAmi500 is a non-commercial fan project and is not affiliated with, endorsed or sponsored by SEGA.
+No ROM image of the original game is included in this repository.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 madness77
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

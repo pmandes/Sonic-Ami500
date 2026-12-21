@@ -1,0 +1,40 @@
+{
+ "waves": {
+  "count": 54,
+  "bytes": 6164,
+  "table_bytes": 444,
+  "pool_id": "2E723EC5",
+  "pruned": true,
+  "full_bytes": 6172,
+  "dedup_bytes": 6164,
+  "zx0_bytes": 2666
+ },
+ "music": [
+  {
+   "file": "music_04.spm",
+   "sms_nr": 4,
+   "sms_nrs": [
+    4
+   ],
+   "subtune": 6,
+   "title": "Scrap Brain Zone",
+   "source": "sid",
+   "frames": 3112,
+   "loop_frame": 40,
+   "bytes": 23084,
+   "voice_bytes": [
+    8734,
+    7908,
+    6406
+   ],
+   "zx0_bytes": 3876,
+   "cents_max": 3.34,
+   "cents_mean": 1.53,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 528,
+   "warnings": {},
+   "waves_used": 53
+  }
+ ],
+ "sfx": {}
+}

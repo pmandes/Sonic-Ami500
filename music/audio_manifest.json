@@ -1,0 +1,739 @@
+{
+ "waves": {
+  "count": 102,
+  "bytes": 11098,
+  "table_bytes": 828,
+  "pool_id": "27379920",
+  "pruned": true,
+  "full_bytes": 11126,
+  "dedup_bytes": 11098,
+  "zx0_bytes": 4597
+ },
+ "music": [
+  {
+   "file": "music_00.spm",
+   "sms_nr": 0,
+   "sms_nrs": [
+    0
+   ],
+   "subtune": 1,
+   "title": "Green Hill Zone",
+   "source": "sid",
+   "frames": 3224,
+   "loop_frame": 920,
+   "bytes": 21648,
+   "voice_bytes": [
+    7882,
+    7692,
+    6038
+   ],
+   "zx0_bytes": 4288,
+   "cents_max": 3.87,
+   "cents_mean": 1.55,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 365,
+   "warnings": {},
+   "waves_used": 59
+  },
+  {
+   "file": "music_01.spm",
+   "sms_nr": 1,
+   "sms_nrs": [
+    1
+   ],
+   "subtune": 2,
+   "title": "Bridge Zone",
+   "source": "sid",
+   "frames": 1586,
+   "loop_frame": 50,
+   "bytes": 11086,
+   "voice_bytes": [
+    3520,
+    4128,
+    3402
+   ],
+   "zx0_bytes": 2677,
+   "cents_max": 3.45,
+   "cents_mean": 1.46,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 202,
+   "warnings": {},
+   "waves_used": 51
+  },
+  {
+   "file": "music_02.spm",
+   "sms_nr": 2,
+   "sms_nrs": [
+    2
+   ],
+   "subtune": 3,
+   "title": "Jungle Zone",
+   "source": "sid",
+   "frames": 1754,
+   "loop_frame": 26,
+   "bytes": 10876,
+   "voice_bytes": [
+    3310,
+    4230,
+    3300
+   ],
+   "zx0_bytes": 2351,
+   "cents_max": 3.34,
+   "cents_mean": 1.77,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 191,
+   "warnings": {},
+   "waves_used": 59
+  },
+  {
+   "file": "music_03.spm",
+   "sms_nr": 3,
+   "sms_nrs": [
+    3
+   ],
+   "subtune": 5,
+   "title": "Labyrinth Zone",
+   "source": "sid",
+   "frames": 1844,
+   "loop_frame": 116,
+   "bytes": 13264,
+   "voice_bytes": [
+    4576,
+    4704,
+    3948
+   ],
+   "zx0_bytes": 2504,
+   "cents_max": 2.96,
+   "cents_mean": 1.62,
+   "filtered_frames": 8,
+   "filter_unsupported_frames": 224,
+   "warnings": {},
+   "waves_used": 56
+  },
+  {
+   "file": "music_04.spm",
+   "sms_nr": 4,
+   "sms_nrs": [
+    4
+   ],
+   "subtune": 6,
+   "title": "Scrap Brain Zone",
+   "source": "sid",
+   "frames": 3112,
+   "loop_frame": 40,
+   "bytes": 23084,
+   "voice_bytes": [
+    8734,
+    7908,
+    6406
+   ],
+   "zx0_bytes": 3893,
+   "cents_max": 3.34,
+   "cents_mean": 1.53,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 528,
+   "warnings": {},
+   "waves_used": 53
+  },
+  {
+   "file": "music_05.spm",
+   "sms_nr": 5,
+   "sms_nrs": [
+    5
+   ],
+   "subtune": 7,
+   "title": "Sky Base Zone",
+   "source": "sid",
+   "frames": 968,
+   "loop_frame": 8,
+   "bytes": 6926,
+   "voice_bytes": [
+    2042,
+    2720,
+    2128
+   ],
+   "zx0_bytes": 1505,
+   "cents_max": 4.26,
+   "cents_mean": 1.64,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 164,
+   "warnings": {},
+   "waves_used": 54
+  },
+  {
+   "file": "music_06.spm",
+   "sms_nr": 6,
+   "sms_nrs": [
+    6
+   ],
+   "subtune": 8,
+   "title": "Title Screen",
+   "source": "sid",
+   "frames": 546,
+   "loop_frame": null,
+   "bytes": 3176,
+   "voice_bytes": [
+    982,
+    1112,
+    1046
+   ],
+   "zx0_bytes": 1352,
+   "cents_max": 4.05,
+   "cents_mean": 1.41,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 51,
+   "warnings": {},
+   "waves_used": 52
+  },
+  {
+   "file": "music_07.spm",
+   "sms_nr": 7,
+   "sms_nrs": [
+    7
+   ],
+   "subtune": 16,
+   "title": "Map Screen (Untitled 16)",
+   "source": "sid",
+   "frames": 153,
+   "loop_frame": null,
+   "bytes": 1124,
+   "voice_bytes": [
+    374,
+    358,
+    356
+   ],
+   "zx0_bytes": 292,
+   "cents_max": 2.89,
+   "cents_mean": 1.98,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 0,
+   "warnings": {},
+   "waves_used": 10
+  },
+  {
+   "file": "music_08.spm",
+   "sms_nr": 8,
+   "sms_nrs": [
+    8
+   ],
+   "subtune": 9,
+   "title": "Invincibility Theme",
+   "source": "sid",
+   "frames": 596,
+   "loop_frame": 20,
+   "bytes": 3758,
+   "voice_bytes": [
+    1080,
+    1564,
+    1078
+   ],
+   "zx0_bytes": 1048,
+   "cents_max": 3.34,
+   "cents_mean": 1.47,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 82,
+   "warnings": {},
+   "waves_used": 61
+  },
+  {
+   "file": "music_09.spm",
+   "sms_nr": 9,
+   "sms_nrs": [
+    9
+   ],
+   "subtune": 11,
+   "title": "Act Complete",
+   "source": "sid",
+   "frames": 337,
+   "loop_frame": null,
+   "bytes": 2342,
+   "voice_bytes": [
+    922,
+    422,
+    962
+   ],
+   "zx0_bytes": 761,
+   "cents_max": 3.52,
+   "cents_mean": 1.63,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 0,
+   "warnings": {},
+   "waves_used": 46
+  },
+  {
+   "file": "music_0a.spm",
+   "sms_nr": 10,
+   "sms_nrs": [
+    10
+   ],
+   "subtune": 12,
+   "title": "Game Over",
+   "source": "sid",
+   "frames": 256,
+   "loop_frame": null,
+   "bytes": 1936,
+   "voice_bytes": [
+    492,
+    782,
+    626
+   ],
+   "zx0_bytes": 883,
+   "cents_max": 3.55,
+   "cents_mean": 1.58,
+   "filtered_frames": 22,
+   "filter_unsupported_frames": 26,
+   "warnings": {},
+   "waves_used": 44
+  },
+  {
+   "file": "music_0b.spm",
+   "sms_nr": 11,
+   "sms_nrs": [
+    11,
+    12,
+    13
+   ],
+   "subtune": 13,
+   "title": "Boss Theme",
+   "source": "sid",
+   "frames": 738,
+   "loop_frame": 18,
+   "bytes": 4648,
+   "voice_bytes": [
+    1484,
+    1658,
+    1470
+   ],
+   "zx0_bytes": 1504,
+   "cents_max": 3.45,
+   "cents_mean": 1.52,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 84,
+   "warnings": {},
+   "waves_used": 43
+  },
+  {
+   "file": "music_0e.spm",
+   "sms_nr": 14,
+   "sms_nrs": [
+    14
+   ],
+   "subtune": 14,
+   "title": "End Credits",
+   "source": "sid",
+   "frames": 5580,
+   "loop_frame": null,
+   "bytes": 37388,
+   "voice_bytes": [
+    13924,
+    12926,
+    10502
+   ],
+   "zx0_bytes": 4381,
+   "cents_max": 3.87,
+   "cents_mean": 1.47,
+   "filtered_frames": 3,
+   "filter_unsupported_frames": 616,
+   "warnings": {},
+   "waves_used": 63
+  },
+  {
+   "file": "music_10.spm",
+   "sms_nr": 16,
+   "sms_nrs": [
+    16
+   ],
+   "subtune": 4,
+   "title": "Special Stage Theme",
+   "source": "sid",
+   "frames": 3592,
+   "loop_frame": 8,
+   "bytes": 24488,
+   "voice_bytes": [
+    7594,
+    9672,
+    7186
+   ],
+   "zx0_bytes": 2509,
+   "cents_max": 3.87,
+   "cents_mean": 1.88,
+   "filtered_frames": 130,
+   "filter_unsupported_frames": 566,
+   "warnings": {},
+   "waves_used": 67
+  },
+  {
+   "file": "music_13.spm",
+   "sms_nr": 19,
+   "sms_nrs": [
+    19
+   ],
+   "subtune": 15,
+   "title": "Good Ending (Untitled 15)",
+   "source": "sid",
+   "frames": 313,
+   "loop_frame": null,
+   "bytes": 2454,
+   "voice_bytes": [
+    408,
+    1012,
+    998
+   ],
+   "zx0_bytes": 946,
+   "cents_max": 3.04,
+   "cents_mean": 1.33,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 0,
+   "warnings": {},
+   "waves_used": 2
+  },
+  {
+   "file": "music_14.spm",
+   "sms_nr": 20,
+   "sms_nrs": [
+    20
+   ],
+   "subtune": 10,
+   "title": "Chaos Emerald Jingle",
+   "source": "sid",
+   "frames": 229,
+   "loop_frame": null,
+   "bytes": 1522,
+   "voice_bytes": [
+    582,
+    442,
+    462
+   ],
+   "zx0_bytes": 497,
+   "cents_max": 3.14,
+   "cents_mean": 1.42,
+   "filtered_frames": 0,
+   "filter_unsupported_frames": 16,
+   "warnings": {},
+   "waves_used": 30
+  }
+ ],
+ "sfx": {
+  "file": "sfx.bin",
+  "count": 35,
+  "bytes": 7362,
+  "zx0_bytes": 1902,
+  "effects": [
+   {
+    "nr": 0,
+    "prio": 2,
+    "channel": 2,
+    "frames": 24,
+    "loop_frame": null,
+    "bytes": 94,
+    "warnings": []
+   },
+   {
+    "nr": 1,
+    "prio": 2,
+    "channel": 2,
+    "frames": 22,
+    "loop_frame": null,
+    "bytes": 96,
+    "warnings": []
+   },
+   {
+    "nr": 2,
+    "prio": 2,
+    "channel": 2,
+    "frames": 24,
+    "loop_frame": null,
+    "bytes": 34,
+    "warnings": []
+   },
+   {
+    "nr": 3,
+    "prio": 2,
+    "channel": 2,
+    "frames": 24,
+    "loop_frame": null,
+    "bytes": 140,
+    "warnings": []
+   },
+   {
+    "nr": 4,
+    "prio": 2,
+    "channel": 2,
+    "frames": 42,
+    "loop_frame": null,
+    "bytes": 176,
+    "warnings": []
+   },
+   {
+    "nr": 5,
+    "prio": 2,
+    "channel": 2,
+    "frames": 47,
+    "loop_frame": null,
+    "bytes": 202,
+    "warnings": []
+   },
+   {
+    "nr": 6,
+    "prio": 2,
+    "channel": 2,
+    "frames": 120,
+    "loop_frame": null,
+    "bytes": 194,
+    "warnings": []
+   },
+   {
+    "nr": 7,
+    "prio": 2,
+    "channel": 2,
+    "frames": 30,
+    "loop_frame": null,
+    "bytes": 186,
+    "warnings": []
+   },
+   {
+    "nr": 8,
+    "prio": 1,
+    "channel": 2,
+    "frames": 102,
+    "loop_frame": null,
+    "bytes": 434,
+    "warnings": []
+   },
+   {
+    "nr": 9,
+    "prio": 1,
+    "channel": 2,
+    "frames": 72,
+    "loop_frame": null,
+    "bytes": 70,
+    "warnings": []
+   },
+   {
+    "nr": 10,
+    "prio": 2,
+    "channel": 2,
+    "frames": 27,
+    "loop_frame": null,
+    "bytes": 90,
+    "warnings": []
+   },
+   {
+    "nr": 11,
+    "prio": 1,
+    "channel": 2,
+    "frames": 4,
+    "loop_frame": 0,
+    "bytes": 18,
+    "warnings": []
+   },
+   {
+    "nr": 12,
+    "prio": 1,
+    "channel": 2,
+    "frames": 38,
+    "loop_frame": null,
+    "bytes": 148,
+    "warnings": []
+   },
+   {
+    "nr": 13,
+    "prio": 1,
+    "channel": 2,
+    "frames": 306,
+    "loop_frame": 90,
+    "bytes": 1200,
+    "warnings": []
+   },
+   {
+    "nr": 14,
+    "prio": 2,
+    "channel": 2,
+    "frames": 216,
+    "loop_frame": 0,
+    "bytes": 872,
+    "warnings": []
+   },
+   {
+    "nr": 15,
+    "prio": 1,
+    "channel": 2,
+    "frames": 41,
+    "loop_frame": null,
+    "bytes": 154,
+    "warnings": []
+   },
+   {
+    "nr": 16,
+    "prio": 2,
+    "channel": 2,
+    "frames": 41,
+    "loop_frame": null,
+    "bytes": 154,
+    "warnings": []
+   },
+   {
+    "nr": 17,
+    "prio": 2,
+    "channel": 2,
+    "frames": 41,
+    "loop_frame": null,
+    "bytes": 154,
+    "warnings": []
+   },
+   {
+    "nr": 18,
+    "prio": 2,
+    "channel": 3,
+    "frames": 32,
+    "loop_frame": null,
+    "bytes": 132,
+    "warnings": []
+   },
+   {
+    "nr": 19,
+    "prio": 1,
+    "channel": 2,
+    "frames": 79,
+    "loop_frame": null,
+    "bytes": 146,
+    "warnings": []
+   },
+   {
+    "nr": 20,
+    "prio": 2,
+    "channel": 2,
+    "frames": 79,
+    "loop_frame": null,
+    "bytes": 146,
+    "warnings": []
+   },
+   {
+    "nr": 21,
+    "prio": 2,
+    "channel": 2,
+    "frames": 79,
+    "loop_frame": null,
+    "bytes": 146,
+    "warnings": []
+   },
+   {
+    "nr": 22,
+    "prio": 2,
+    "channel": 2,
+    "frames": 79,
+    "loop_frame": null,
+    "bytes": 146,
+    "warnings": []
+   },
+   {
+    "nr": 23,
+    "prio": 1,
+    "channel": 3,
+    "frames": 160,
+    "loop_frame": null,
+    "bytes": 648,
+    "warnings": []
+   },
+   {
+    "nr": 24,
+    "prio": 1,
+    "channel": 3,
+    "frames": 21,
+    "loop_frame": null,
+    "bytes": 56,
+    "warnings": []
+   },
+   {
+    "nr": 25,
+    "prio": 2,
+    "channel": 2,
+    "frames": 40,
+    "loop_frame": null,
+    "bytes": 128,
+    "warnings": []
+   },
+   {
+    "nr": 26,
+    "prio": 1,
+    "channel": 2,
+    "frames": 3,
+    "loop_frame": null,
+    "bytes": 14,
+    "warnings": []
+   },
+   {
+    "nr": 27,
+    "prio": 1,
+    "channel": 3,
+    "frames": 18,
+    "loop_frame": null,
+    "bytes": 80,
+    "warnings": []
+   },
+   {
+    "nr": 28,
+    "prio": 1,
+    "channel": 2,
+    "frames": 36,
+    "loop_frame": null,
+    "bytes": 144,
+    "warnings": []
+   },
+   {
+    "nr": 29,
+    "prio": 1,
+    "channel": 2,
+    "frames": 35,
+    "loop_frame": null,
+    "bytes": 208,
+    "warnings": []
+   },
+   {
+    "nr": 30,
+    "prio": 2,
+    "channel": 2,
+    "frames": 30,
+    "loop_frame": null,
+    "bytes": 186,
+    "warnings": []
+   },
+   {
+    "nr": 31,
+    "prio": 2,
+    "channel": 2,
+    "frames": 30,
+    "loop_frame": null,
+    "bytes": 186,
+    "warnings": []
+   },
+   {
+    "nr": 32,
+    "prio": 2,
+    "channel": 3,
+    "frames": 81,
+    "loop_frame": null,
+    "bytes": 176,
+    "warnings": []
+   },
+   {
+    "nr": 33,
+    "prio": 1,
+    "channel": 2,
+    "frames": 43,
+    "loop_frame": null,
+    "bytes": 190,
+    "warnings": []
+   },
+   {
+    "nr": 34,
+    "prio": 1,
+    "channel": 2,
+    "frames": 21,
+    "loop_frame": null,
+    "bytes": 62,
+    "warnings": []
+   }
+  ]
+ }
+}

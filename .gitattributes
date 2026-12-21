@@ -1,0 +1,23 @@
+# Teksty w LF; binaria oznaczone jawnie
+* text=auto eol=lf
+
+*.s text eol=lf
+*.i text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.uae text eol=lf
+*.ps1 text eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+*.adf binary
+*.hdf binary
+*.bin binary
+*.spm binary
+*.png binary
+*.bmp binary
+*.iff binary
+*.zx0 binary
+*.exe binary
+*.o binary

@@ -1,0 +1,134 @@
+{
+  "_opis": "Punkty petli utworow muzyki (metadane, bez danych gry). loop_frame = ramka, do ktorej skacze strumien po ramce frames-1; null = bez petli. Wyznaczone przez sid2paula.py --find-loop.",
+  "sid_sha256": "dd363ea67a4da28fab3c016ef4a2b7cb4d796569e4e88449da53817ebee5e249",
+  "tunes": {
+    "1": {
+      "title": "Green Hill Zone",
+      "hvsc_frames": 3170,
+      "emulated_frames": 9510,
+      "loop_frame": 920,
+      "period": 2304,
+      "frames": 3224
+    },
+    "2": {
+      "title": "Bridge Zone",
+      "hvsc_frames": 1540,
+      "emulated_frames": 4620,
+      "loop_frame": 50,
+      "period": 1536,
+      "frames": 1586
+    },
+    "3": {
+      "title": "Jungle Zone",
+      "hvsc_frames": 1725,
+      "emulated_frames": 5175,
+      "loop_frame": 26,
+      "period": 1728,
+      "frames": 1754
+    },
+    "4": {
+      "title": "Special Stage Theme",
+      "hvsc_frames": 3576,
+      "emulated_frames": 10728,
+      "loop_frame": 8,
+      "period": 3584,
+      "frames": 3592
+    },
+    "5": {
+      "title": "Labyrinth Zone",
+      "hvsc_frames": 1725,
+      "emulated_frames": 5175,
+      "loop_frame": 116,
+      "period": 1728,
+      "frames": 1844
+    },
+    "6": {
+      "title": "Scrap Brain Zone",
+      "hvsc_frames": 3065,
+      "emulated_frames": 9195,
+      "loop_frame": 40,
+      "period": 3072,
+      "frames": 3112
+    },
+    "7": {
+      "title": "Sky Base Zone",
+      "hvsc_frames": 958,
+      "emulated_frames": 2874,
+      "loop_frame": 8,
+      "period": 960,
+      "frames": 968
+    },
+    "8": {
+      "title": "Title Screen",
+      "hvsc_frames": 550,
+      "emulated_frames": 2400,
+      "loop_frame": null,
+      "period": null,
+      "frames": 546
+    },
+    "9": {
+      "title": "Invincibility Theme",
+      "hvsc_frames": 576,
+      "emulated_frames": 2400,
+      "loop_frame": 20,
+      "period": 576,
+      "frames": 596
+    },
+    "10": {
+      "title": "Chaos Emerald Jingle",
+      "hvsc_frames": 250,
+      "emulated_frames": 2400,
+      "loop_frame": null,
+      "period": null,
+      "frames": 229
+    },
+    "11": {
+      "title": "Act Complete",
+      "hvsc_frames": 323,
+      "emulated_frames": 2400,
+      "loop_frame": null,
+      "period": null,
+      "frames": 337
+    },
+    "12": {
+      "title": "Game Over",
+      "hvsc_frames": 244,
+      "emulated_frames": 2400,
+      "loop_frame": null,
+      "period": null,
+      "frames": 256
+    },
+    "13": {
+      "title": "Boss Theme",
+      "hvsc_frames": 720,
+      "emulated_frames": 2400,
+      "loop_frame": 18,
+      "period": 720,
+      "frames": 738
+    },
+    "14": {
+      "title": "End Credits",
+      "hvsc_frames": 5560,
+      "emulated_frames": 16680,
+      "loop_frame": null,
+      "period": null,
+      "frames": 5580
+    },
+    "15": {
+      "title": "Good Ending (Untitled 15)",
+      "hvsc_frames": 340,
+      "emulated_frames": 2400,
+      "loop_frame": null,
+      "period": null,
+      "frames": 313
+    },
+    "16": {
+      "title": "Map Screen (Untitled 16)",
+      "hvsc_frames": 150,
+      "emulated_frames": 2400,
+      "loop_frame": null,
+      "period": null,
+      "frames": 153
+    }
+  }
+}
